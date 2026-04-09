@@ -1,0 +1,33 @@
+{
+  "name": "alpaka-discord-mcp-bot",
+  "version": "0.1.0",
+  "description": "Discord bot + MCP server powered by Ollama for prompt-driven Discord server operations.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "keywords": [
+    "discord",
+    "mcp",
+    "ollama",
+    "bot",
+    "voice"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@discordjs/voice": "^0.18.0",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.5.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3"
+  }
+}
